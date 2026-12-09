@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Práctica RIWI · Practice Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pr-app" data-view="setup">
+  <a class="pr-skip" href="#pr-main">Saltar al contenido</a>
+  <header class="pr-header">
+    <div class="pr-masthead">
+      <div class="pr-brand">
+        <svg class="pr-mark" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" focusable="false">
+          <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#1b2440" stroke="#7384b0" stroke-width="1.5"/>
+          <path d="M24 11 7 19l17 8 17-8-17-8Z" fill="#b6a2ff"/>
+          <path d="M14 25v7c0 2.4 4.5 5 10 5s10-2.6 10-5v-7l-10 4.7L14 25Z" fill="#b9ff66"/>
+          <path d="M41 21v10" stroke="#b6a2ff" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <div class="pr-brand-text">
+          <p class="pr-brand-name"><span>RIWI</span> / Practice Lab</p>
+          <p class="pr-kicker">Práctica independiente · sin registro · no oficial</p>
+        </div>
+      </div>
+      <p class="pr-tagline">Repasa con preguntas del simulacro y prácticas nuevas, y aprende de cada error.</p>
+      <h1 class="pr-title">Práctica RIWI</h1>
+      <p id="pr-meta" class="pr-meta"></p>
+    </div>
+  </header>
+  <main id="pr-main" class="pr-main">
+    <div id="pr-status" class="pr-sr" role="status" aria-live="polite"></div>
+    <section id="pr-setup" aria-labelledby="pr-setup-h"></section>
+    <section id="pr-quiz" aria-labelledby="pr-q-h" hidden></section>
+    <section id="pr-results" aria-labelledby="pr-r-h" hidden></section>
+  </main>
+  <script src="questions.js"></script>
+  <script src="questions-extra.js"></script>
+  <script src="engine.js"></script>
+  <script src="catalog.js"></script>
+  <script src="public-mode.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
